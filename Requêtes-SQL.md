@@ -37,9 +37,9 @@ SELECT * FROM
 			WHEN adresse_id = '93029_3180_00030' THEN 'true'
 			ELSE 'false'
 		END as is_adresse_match
-	FROM etl.basol) A,
+	FROM kelrisks.basol) A,
 	(SELECT geog 
-		FROM etl.cadastre 
+		FROM kelrisks.cadastre 
 		WHERE st_dwithin(
 				st_setsrid(st_makepoint(2.4372, 48.9296), 4326),
 				geog,
