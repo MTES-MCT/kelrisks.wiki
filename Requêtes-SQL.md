@@ -1,5 +1,5 @@
 
-### Recherche site à partir d'un code parcelle 
+### Recherche de sites à partir d'un code parcelle 
 
 ```sql
 SELECT * FROM kelrisks.basol A,
